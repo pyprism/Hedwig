@@ -11,7 +11,7 @@ django-debug-toolbar==8.0.0
 pytest-django==4.14.0
 requests-mock==1.12.1
 djangorestframework==3.18.2
-markdown==3.11
+markdown==3.11.4
 django-filter==26.1
 django-storages[s3]==1.14.6
 djangorestframework-simplejwt==5.5.1
